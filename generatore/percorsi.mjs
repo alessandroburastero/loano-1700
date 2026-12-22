@@ -1,0 +1,5 @@
+// esporta da web/src/luogo.js ogni posizione e percorso di camera, campionati, per controlla_camere.py. Uso: node percorsi.mjs node_modules uscita.json
+import fs from 'fs'; import { createRequire } from 'module'; import { pathToFileURL } from 'url';
+const [,,NM,OUT]=process.argv, THREE=await import(pathToFileURL(createRequire(NM+'/x.js').resolve('three')).href.replace('three.cjs','three.module.js')), tmp=OUT+'.mjs'; fs.copyFileSync(new URL('../web/src/luogo.js',import.meta.url),tmp); const L=await import(pathToFileURL(tmp).href); fs.unlinkSync(tmp);
+const out=[]; for(const v of L.VISTE) out.push({id:'vista '+v.n,p:[v.da],a:v.a}); for(const l of L.LUOGHI) out.push({id:'scheda '+l.id,p:[l.da],a:l.a});
+L.TOUR.forEach((c,k)=>c.riprese.forEach((r,i)=>{ const p=r.da.length<2?r.da:(q=>[...Array(121)].map((_,j)=>q.getPoint(j/120).toArray()))(new THREE.CatmullRomCurve3(r.da.map(x=>new THREE.Vector3(...x)),false,'centripetal')); out.push({id:`tour ${k}:${i}`,p,a:r.a[0]}); })); fs.writeFileSync(OUT,JSON.stringify(out));

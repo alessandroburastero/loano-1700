@@ -1,0 +1,1 @@
+{"private":true,"type":"module","dependencies":{"@gltf-transform/cli":"^4.5.1","esbuild":"^0.28.2","n8ao":"^2.1.2","postprocessing":"^6.39.6","three":"0.187.0","three-mesh-bvh":"^0.10.1"},"optionalDependencies":{"playwright-core":"^1.50.0"}}
