@@ -1,6 +1,6 @@
 # Loano 1700
 
-Il visore nuovo è la cartella `web/`. La versione originale (`index.html` nella radice, `Loano.glb`, `loano-web.js`) è conservata.
+La pagina principale di GitHub Pages apre il sito in [`web/`](web/). La prima versione è disponibile in [`visore-originale.html`](visore-originale.html) e usa `Loano.glb` e `loano-web.js`.
 
 ```bash
 python3.13 -m venv .venv && .venv/bin/pip install -r requirements.txt && npm install
