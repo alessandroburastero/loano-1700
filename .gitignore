@@ -1,0 +1,5 @@
+node_modules/
+.venv/
+generatore/cache/
+fotogrammi/
+__pycache__/
