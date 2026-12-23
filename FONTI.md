@@ -21,3 +21,10 @@ La ricerca storica resta in [loano-1700-luoghi-e-fonti.md](loano-1700-luoghi-e-f
 - **Duomo.** Dodici lati secondo due fonti, dieci secondo altre schede.
 
 Il codice del generatore e del visore viene dalla skill `ricostruzione-storica-3d`, nata con Savona 1525.
+
+## Verzi, Borgata Chiesa
+
+- La [tesi dell'Università di Genova, pp. 3–4](https://unire.unige.it/bitstream/handle/123456789/4171/tesi19020395.pdf?group=an&isAllowed=y&sequence=1#page=5) riporta la descrizione del 1624 di Giovanni Ambrogio Paneri. Navata unica, coro a ponente, Madonna col Bambino e piazza sul poggio sono documentati. Dipinto, alzati, campanile e aperture sono interpretazioni.
+- Il [SIUSA](https://siusa-archivi.cultura.gov.it/cgi-bin/siusa/pagina.pl?Chiave=31887&TipoPag=prodente) documenta la podesteria di Pietra e l'aggregazione a Loano nel 1878.
+- Il [punto di riferimento sul sagrato](https://maremontanarunningpark.com/poi/chiesa-di-santa-maria-delle-grazie/) è a 44.157304 N, 8.235048 E. Ingombri e tracciato del Nimbalto semplificati da [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. Confronto visivo con Esri World Imagery. Quote moderne da AWS Terrain Tiles, spianata adattata. Le case, la viabilità e le colture nel 1700 sono ipotetiche.
+- Il modello GLB incorpora le texture del progetto. Per rigenerarlo seguire le istruzioni in testa a `generatore/verzi.py` dalla cartella `generatore`, creando prima la directory `cache`.

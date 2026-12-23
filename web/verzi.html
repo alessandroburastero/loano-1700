@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verzi · Loano 1700</title>
+<link rel="icon" href="data:,">
+<style>
+body { margin:0; background:#283838; color:#fff6e2; font:16px/1.5 system-ui,sans-serif }
+canvas { display:block;position:fixed;inset:0;touch-action:none }
+header, footer, details, #status { position:fixed; background:#14201fee; border:1px solid #fff3; border-radius:6px; box-shadow:0 6px 25px #0002 }
+header { top:18px;left:18px;padding:12px 20px }
+a { color:#f6cb90 }
+header a { text-decoration:none;font-size:14px }
+h1 { font:32px Georgia,serif;margin:3px 0 }
+footer { bottom:30px;left:50%;transform:translateX(-50%);display:flex;padding:5px }
+button { font:inherit; background:none;color:inherit; border:0;border-radius:4px;padding:10px 16px;cursor:pointer }
+button[aria-pressed=true] { background:#e0a458;color:#15191a }
+details { right:18px;top:18px;max-width:min(335px,85vw);padding:11px 16px;max-height:58vh;overflow:auto }
+summary { cursor:pointer }
+p { font-size:15px;margin-bottom:5px }
+small { position:fixed;bottom:0;right:0;background:#14201fc9;padding:1px 6px;font-size:11px }
+#status { top:48%;left:50%;transform:translateX(-50%);padding:12px }
+@media(max-width:650px){
+ header {left:8px;top:8px;padding:6px 12px}
+ h1 {font-size:23px}
+ details {top:8px;right:8px}
+ button {padding:9px 12px;font-size:14px}
+}
+</style>
+<script type="importmap">{"imports":{"three":"../vendor/three/three.module.js"}}</script>
+</head>
+<body>
+<canvas aria-label="Modello orbitabile di Borgata Chiesa"></canvas>
+<header><a href="./">← Loano 1700</a><h1>Verzi</h1></header>
+<details>
+<summary>Scheda storica</summary>
+<p id="info"></p>
+<p>Trascina per ruotare, usa la rotella o due dita per avvicinarti.</p>
+<a href="data/verzi.glb" download>Scarica il modello 3D</a>
+</details>
+<footer>
+<button aria-pressed="true">Borgata</button>
+<button aria-pressed="false">Sagrato</button>
+<button aria-pressed="false">Valle</button>
+</footer>
+<small>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://registry.opendata.aws/terrain-tiles/">Terrain Tiles</a> · Poly Haven</small>
+<div id="status" role="status">Caricamento di Verzi…</div>
+<script type="module" src="src/verzi.js"></script>
+</body>
+</html>
